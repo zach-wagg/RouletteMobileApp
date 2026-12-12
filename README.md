@@ -40,14 +40,16 @@ flutter run
 The app targets a landscape layout. On a physical or virtual device, run it in either landscape orientation.
 ## Project Structure
 ```text
+```text
 mobile_application_project/
 ÃÄÄ lib/
-³   ÃÄÄ main.dart             # App entry point and global screen configuration
+³   ÃÄÄ main.dart           # App entry point and global screen configuration
 ³   ÀÄÄ pages/
-³       ÃÄÄ home.dart         # Main menu, animated background, and neon controls
-³       ÀÄÄ play_screen.dart  # Roulette gameplay, betting, payouts, and reset logic
+³       ÃÄÄ home.dart       # Main menu, animated background, and neon controls
+³       ÀÄÄ play_screen.dart # Roulette gameplay, betting, payouts, and reset logic
 ÀÄÄ assets/
-    ÀÄÄ roulette_wheel.png    # Wheel image used during play
+    ÀÄÄ roulette_wheel.png  # Wheel image used during play
+```
 ```
 ## Gameplay
 1. Select **Play** from the main menu.
