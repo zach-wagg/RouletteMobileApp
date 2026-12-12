@@ -41,15 +41,13 @@ The app targets a landscape layout. On a physical or virtual device, run it in e
 ## Project Structure
 ```text
 mobile_application_project/
-ÃÄÄ lib/
-³   ÃÄÄ main.dart           # App entry point and global screen configuration
-³   ÀÄÄ pages/
-³       ÃÄÄ home.dart       # Main menu, animated background, and neon controls
-³       ÀÄÄ play_screen.dart # Roulette gameplay, betting, payouts, and reset logic
-ÀÄÄ assets/
-    ÀÄÄ roulette_wheel.png  # Wheel image used during play
-```
-```
++-- lib/
+|   +-- main.dart           # App entry point and global screen configuration
+|   \-- pages/
+|       +-- home.dart       # Main menu, animated background, and neon controls
+|       \-- play_screen.dart # Roulette gameplay, betting, payouts, and reset logic
+\-- assets/
+    \-- roulette_wheel.png  # Wheel image used during play
 ```
 ## Gameplay
 1. Select **Play** from the main menu.
